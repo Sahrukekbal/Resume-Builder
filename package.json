@@ -1,0 +1,15 @@
+{
+  "name": "ai-resume-and-cv-builder",
+  "version": "1.0.0",
+  "description": "BCA Final Year Project - AI Resume & CV Builder",
+  "scripts": {
+    "dev": "npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "client": "npm --prefix client run dev",
+    "server": "npm --prefix server run dev"
+  },
+  "keywords": ["ai-resume", "cv-builder", "bca-project", "mern-stack"],
+  "author": "Sahruk",
+  "license": "ISC"
+}
+
